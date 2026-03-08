@@ -1,0 +1,17 @@
+{
+    "name": "vladimirbagramov/web-lab4",
+    "autoload": {
+        "psr-4": {
+            "Vladimirbagramov\\WebLab4\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Vladimir Bagramov",
+            "email": "vova34k@mail.ru"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
