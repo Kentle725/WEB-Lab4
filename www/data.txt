@@ -1,2 +1,6 @@
 Иванов Иван Иванович;20;doctor3;on;virtual_visit
 Иванов Иван Иванович;34;doctor1;on;fast_visit
+Иванов Иван Иванович;6456;doctor2;;virtual_visit
+Иванов Иван Иванович;6456;doctor2;;virtual_visit
+aaaaaa;432;doctor1;;virtual_visit
+Иванов Иван Иванович;432;doctor2;on;personal_visit

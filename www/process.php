@@ -36,6 +36,8 @@ $_SESSION['visit_form'] = $visit_form;
 $line = $patient_name . ";" . $age . ";" . $doctor . ";" . $first_consultation . ";" . $visit_form . "\n";
 file_put_contents("data.txt", $line, FILE_APPEND);
 
+setcookie("last_submission", date('Y-m-d H:i:s'), time() + 3600, "/");
+
 header("Location: index.php");
 exit();
 ?>

@@ -1,4 +1,13 @@
-<?php session_start(); ?>
+<?php 
+session_start();
+require_once 'UserInfo.php';
+$info = UserInfo::getInfo();
+
+echo "<h3>Информация о пользователе:</h3>";
+foreach ($info as $key => $val) {
+	echo htmlspecialchars($key) . ': ' . htmlspecialchars($val) . '<br>';
+}
+?>
 
 <?php if(isset($_SESSION['errors'])): ?>
     <ul style="color:red;">
