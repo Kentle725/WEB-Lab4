@@ -18,6 +18,15 @@ if(!empty($errors)){
     exit();
 }
 
+require_once 'ApiClient.php';
+$api = new ApiClient();
+
+$url = 'https://api.spaceflightnewsapi.net/v4/reports/';
+$apiData = $api->request($url);
+
+$_SESSION['api_data'] = $apiData;
+
+
 $_SESSION['patient_name'] = $patient_name;
 $_SESSION['age'] = $age;
 $_SESSION['doctor'] = $doctor;
